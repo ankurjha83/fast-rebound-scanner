@@ -1,7 +1,7 @@
 {
   "cash": 89750.37262158007,
   "equity": 89750.37262158007,
-  "last_processed_session": "2026-12-04",
+  "last_processed_session": "2026-12-07",
   "model_version": "fast-rebound-v1-frozen",
   "pending": [
     {
@@ -110,8 +110,9 @@
     "2026-11-30",
     "2026-12-02",
     "2026-12-03",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-07"
   ],
   "schema_version": 1,
-  "updated_at_utc": "2026-12-05T07:39:19.016641+00:00"
+  "updated_at_utc": "2026-12-08T10:53:43.649984+00:00"
 }
